@@ -1,0 +1,20 @@
+# Keep .git/ in the build context for Silver-style repository packaging.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+web/dist/
+dist/
+build/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.env
+.env.*
+.idea/
+.vscode/
+
+mock_weights_part1.bin
+mock_weights_part2.bin
